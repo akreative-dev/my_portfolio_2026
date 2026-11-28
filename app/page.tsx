@@ -2828,7 +2828,7 @@ useEffect(() => {
 
 
       {/* =========================================================== */}
-      {/* 🔬 ARTEFACT B: SLIDE-OUT PANEL (CIFAR-10 MINI LAB NOTEBOOK) */}
+      {/* ARTEFACT B: SLIDE-OUT PANEL (CIFAR-10 MINI LAB NOTEBOOK) */}
       {/* =========================================================== */}
       <div
         className={`fixed inset-0 z-50 flex justify-start transition-all duration-700 ease-in-out ${
@@ -6636,7 +6636,7 @@ useEffect(() => {
 
                     <div className="relative w-full aspect-[4/3] overflow-hidden">
                       <Image
-                        src="/Portraits2014/Portraits2.jpg"
+                        src="/Portraits2014/portraits2.jpg"
                         alt="Portraits 2014 printed booklet"
                         fill
                         className="object-cover"
@@ -6672,7 +6672,7 @@ useEffect(() => {
                   <div className="border-2 border-black bg-white">
                     <div className="relative w-full aspect-[3/4] overflow-hidden">
                       <Image
-                        src="/Portraits2014/Portraits4.jpg"
+                        src="/Portraits2014/portraits4.jpg"
                         alt="Portraits 2014 poster"
                         fill
                         className="object-contain"
@@ -6685,7 +6685,7 @@ useEffect(() => {
                   <div className="border-2 border-black bg-white">
                     <div className="relative w-full aspect-[3/4] overflow-hidden">
                       <Image
-                        src="/Portraits2014/Portraits5.jpg"
+                        src="/Portraits2014/portraits5.jpg"
                         alt="Portraits 2014 poster"
                         fill
                         className="object-contain"
@@ -7487,7 +7487,7 @@ useEffect(() => {
 
                 <div className="border-2 border-black bg-white shadow-[5px_5px_0px_#000]">
                   <Image
-                    src="/manifesto/Manifesto7.jpg"
+                    src="/manifesto/manifesto7.jpg"
                     alt="Manifesto concertina book opened"
                     width={1772}
                     height={1181}
@@ -7497,7 +7497,7 @@ useEffect(() => {
 
                 <div className="border-2 border-black bg-white shadow-[5px_5px_0px_#000]">
                   <Image
-                    src="/manifesto/Manifesto9.jpg"
+                    src="/manifesto/manifesto9.jpg"
                     alt="Manifesto printed books and pages"
                     width={1772}
                     height={1181}
@@ -7516,7 +7516,7 @@ useEffect(() => {
 
                   <div className="border-2 border-black bg-white">
                     <Image
-                      src="/manifesto/Manifesto3.jpg"
+                      src="/manifesto/manifesto3.jpg"
                       alt="Manifesto book covers"
                       width={1772}
                       height={1181}
@@ -7526,7 +7526,7 @@ useEffect(() => {
 
                   <div className="border-2 border-black bg-white">
                     <Image
-                      src="/manifesto/Manifesto4.jpg"
+                      src="/manifesto/manifesto4.jpg"
                       alt="Manifesto typography detail"
                       width={1772}
                       height={1181}
@@ -7536,7 +7536,7 @@ useEffect(() => {
 
                   <div className="border-2 border-black bg-white">
                     <Image
-                      src="/manifesto/Manifesto12.jpg"
+                      src="/manifesto/manifesto12.jpg"
                       alt="Manifesto printed concertina outcome"
                       width={1772}
                       height={1181}
@@ -7546,7 +7546,7 @@ useEffect(() => {
 
                   <div className="border-2 border-black bg-white">
                     <Image
-                      src="/manifesto/Manifesto13.jpg"
+                      src="/manifesto/manifesto13.jpg"
                       alt="Manifesto printed outcome detail"
                       width={1772}
                       height={1181}
