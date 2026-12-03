@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Space_Grotesk, JetBrains_Mono } from "next/font/google";
+import { Analytics } from '@vercel/analytics/next';
 import "./global.css";
 
 const spaceGrotesk = Space_Grotesk({
@@ -25,6 +26,6 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className="scroll-smooth"><body className={`${spaceGrotesk.variable} ${jetbrainsMono.variable} antialiased bg-[#fdfcf0] text-[#1a1a1b]`}>{children}</body></html>
+    <html lang="en" className="scroll-smooth"><body className={`${spaceGrotesk.variable} ${jetbrainsMono.variable} antialiased bg-[#fdfcf0] text-[#1a1a1b]`}>{children}<Analytics /></body></html>
   );
 }
