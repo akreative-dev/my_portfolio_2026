@@ -6,14 +6,14 @@ I am a Computer Science MSc graduate and aspiring software developer with a mult
 
 This portfolio showcases selected projects and my journey from creative design into technology.
 
-## 🛠 Built With
+## Built With
 
 - Next.js
 - TypeScript
 - CSS
 - React
 
-## 📂 Featured Work
+## Featured Work
 
 Projects featured in this portfolio include:
 
@@ -22,7 +22,7 @@ Projects featured in this portfolio include:
 - **Machine Learning Projects**
 - **Software Engineering Projects**
 
-## 🚀 Running the Project Locally
+## Running the Project Locally
 
 Clone the repository:
 
